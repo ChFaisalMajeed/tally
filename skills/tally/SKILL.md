@@ -1,9 +1,9 @@
 ---
-name: fieldform
+name: tally
 description: Design, implement, refine or audit websites, apps, dashboards, visual identities, components and presentations. Use for frontend and UI/UX work, DESIGN.md, charts, accessibility, responsive layouts, gestures, animation and generic-looking interfaces.
 ---
 
-# Fieldform
+# Tally
 
 Choose one concrete task a person needs to finish. Identify the most costly mistake and the signal that shows success. Use those answers to resolve competing design choices.
 
